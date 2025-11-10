@@ -1,0 +1,28 @@
+# YOLOv5 dataset config adapted for PPE detection
+
+# Absolute path to dataset root; update to your environment
+path: /ABSOLUTE/PATH/TO/datalake
+
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 6
+
+# Class names (update to match dataset)
+names:
+  0: hard_hat
+  1: safety_vest
+  2: gloves
+  3: goggles
+  4: boots
+  5: harness
+
+roboflow:
+  workspace: local
+  project: ppe
+  version: 1
+  license: CC BY 4.0
+  url: https://roboflow.com
+

@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# YOLOv5 artifacts
+runs/
+
+# Xcode
+*.xcuserstate
+*.xcworkspace/
+DerivedData/
+build/
+
+# CoreML compiled artifacts
+*.mlmodelc
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# Logs
+*.log
+

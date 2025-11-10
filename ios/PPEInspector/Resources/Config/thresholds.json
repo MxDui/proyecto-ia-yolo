@@ -1,0 +1,21 @@
+{
+  "confidence": {
+    "hard_hat": 0.45,
+    "safety_vest": 0.40,
+    "gloves": 0.35,
+    "goggles": 0.45,
+    "boots": 0.40,
+    "harness": 0.50
+  },
+  "iouThreshold": 0.45,
+  "persistFrames": 8,
+  "minBoxArea": {
+    "hard_hat": 2400,
+    "safety_vest": 4200,
+    "gloves": 800,
+    "goggles": 1200,
+    "boots": 1600,
+    "harness": 2600
+  }
+}
+
